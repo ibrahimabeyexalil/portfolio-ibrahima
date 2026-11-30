@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Inter } from "next/font/google";
 import "./globals.css";
-
+import Navigation from "@/components/public/navigation";
 const titres = Plus_Jakarta_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
@@ -26,7 +26,10 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="fr" className={`${titres.variable} ${texte.variable}`}>
-      <body>{children}</body>
+ <body>
+  <Navigation />
+  <main id="contenu">{children}</main>
+</body>
     </html>
   );
 }
