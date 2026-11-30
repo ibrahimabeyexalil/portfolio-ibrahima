@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-principale: #0c4a8e;
+  --color-principale-survol: #093a70;
+  --color-principale-clic: #072c55;
+  --color-secondaire: #97c5e1;
+  --color-fond: #ffffff;
+  --color-fond-section: #f1f7fb;
+  --color-texte: #0f172a;
+  --color-texte-secondaire: #475569;
+  --color-succes: #15803d;
+  --color-erreur: #b91c1c;
+  --color-avertissement: #b45309;
+  --color-bordure: #e2e8f0;
+
+  --font-titre: var(--font-plus-jakarta), system-ui, sans-serif;
+  --font-texte: var(--font-inter), system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-fond);
+    color: var(--color-texte);
+    font-family: var(--font-texte);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-titre);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  h1 { font-size: 2.25rem; }
+  h2 { font-size: 1.75rem; }
+  h3 { font-size: 1.5rem; }
+  @media (min-width: 768px) {
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2.25rem; }
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-principale);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px var(--color-secondaire);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
