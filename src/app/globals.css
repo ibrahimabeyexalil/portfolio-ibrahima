@@ -8,6 +8,7 @@
   --color-fond: #ffffff;
   --color-fond-section: #f1f7fb;
   --color-fond-projets: #ffffff;
+  --color-fond-projets-hover: #f1f7fb;
   --color-texte: #0f172a;
   --color-texte-secondaire: #475569;
   --color-succes: #15803d;
@@ -58,6 +59,10 @@ html[data-theme="dark"] #projets .project-card > div {
 html[data-theme="dark"] #projets .project-card-dark-logo,
 html[data-theme="dark"] #projets .project-card-dark-logo > div {
   background-color: var(--color-fond-section);
+}
+
+html[data-theme="dark"] #projets-lightbox .text-principale {
+  color: var(--color-principale);
 }
 
 @layer base {
