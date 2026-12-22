@@ -60,6 +60,8 @@
 ## 7. Animations et interactions
 - Animations autorisées : apparition en fondu avec léger glissement vertical (8 px), changement de couleur au survol
 - Durée maximale : 300 ms
+- Exception validée pour la Hero : flottement discret du portrait (4 px, cycle lent), suivi du pointeur limité à 4 px et curseur décoratif uniquement sur ordinateur.
+- Les animations continues et le curseur décoratif sont désactivés sur les écrans tactiles et lorsque `prefers-reduced-motion` est activé.
 - Respect de la préférence « réduire les animations » (prefers-reduced-motion) : toutes les animations sont alors désactivées
 
 ## 8. Accessibilité et performance
@@ -81,5 +83,5 @@ L'IA n'a PAS le droit de :
 - coder une couleur, une police ou un texte en dur : tout doit venir de la configuration Tailwind ou de la base de données
 - créer un composant qui ne respecte pas les sections 2 à 8
 - utiliser #97C5E1 comme couleur de texte sur fond clair
-- ajouter des animations de plus de 300 ms
+- ajouter des animations de plus de 300 ms, hors exception validée pour le flottement discret du portrait de la Hero
 - modifier un module autre que celui demandé

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-
+import Image from "next/image";
 const liens = [
   { href: "#accueil", libelle: "Accueil" },
   { href: "#a-propos", libelle: "À propos" },
@@ -39,7 +39,7 @@ export default function Navigation() {
           className="mx-auto flex h-16 max-w-[1200px] items-center justify-between px-4 md:px-8"
         >
           <a href="#accueil" className="font-titre text-xl font-bold text-principale">
-            Ibrahima Beye
+          <Image src="/logo.svg" alt="Logo AlXalil" width={40} height={40} priority className="h-10 w-auto" /> 
           </a>
 
           <ul className="hidden items-center gap-8 md:flex">
